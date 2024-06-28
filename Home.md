@@ -11,7 +11,13 @@ Phase 1 ( Feb 2024- )
     * Fourier coefficients (Phasor coordinates shown for exponential and gaussian curves) fftw
   * others
 
+Data collection in a sparse domain is often Poissonian in nature. 
+ - The error (robustness) and sensitivity (SNR) of the collection are two main interests that we could improve.
+ - 
+
+
 References
 
 1. Basics of Compressed Sensing Techniques : 
 [Candes Tao 2006 IEEE](https://ieeexplore.ieee.org/abstract/document/4016283)
+2. Compressed Sensing in Poissonian [Willet UIC](https://doi.org/10.1109/TSP.2010.2049997)
